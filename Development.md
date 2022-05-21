@@ -5,6 +5,8 @@ This outlines the basic development workflow for Wellenplan.
 Wellenplan heavily builds on [Directus](https://directus.io/),
 so some familiarity with that is assumed.
 
+# Setting up a Development Environment
+
 ## Clone the repository
 
 ```bash
@@ -40,6 +42,8 @@ npm run bootstrap
 ```bash
 npm run start
 ```
+
+# Working with the Development Environment
 
 ## Generate Migrations
 
