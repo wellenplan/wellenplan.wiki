@@ -1,4 +1,4 @@
-# Development 
+# Development
 
 This outlines the basic development workflow for Wellenplan.
 
